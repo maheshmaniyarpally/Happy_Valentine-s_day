@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Valentine’s Day ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Card -->
+  <div class="card" id="card">
+    <h1>Happy Valentine’s Day 💖</h1>
+    <p>You make my world brighter every single day.</p>
+    <button onclick="openSurprise()">Open My Surprise ❤️</button>
+  </div>
+
+  <!-- Gallery (same layout as your original) -->
+  <div class="gallery hidden" id="gallery">
+
+    <div class="photo">
+      <img src="images/pic1.jpeg" alt="" />
+      <button onclick="openPopup(0)">More Love 💖</button>
+    </div>
+
+    <div class="photo heart">
+      <img src="images/pic3.jpeg" alt="" />
+      <button onclick="openPopup(1)">More Love 💞</button>
+    </div>
+
+    <div class="photo">
+      <img src="images/pic2.jpeg" alt="" />
+      <button onclick="openPopup(2)">More Love 😘</button>
+    </div>
+
+  </div>
+
+  <!-- Popup -->
+  <div class="popup hidden" id="popup">
+    <div class="popup-box">
+      <span class="close" onclick="closePopup()">×</span>
+      <div id="popupContent"></div>
+    </div>
+  </div>
+  
+  <audio id="loveSong" loop>
+  <source src="music/love.mp3" type="audio/mpeg">
+</audio>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
